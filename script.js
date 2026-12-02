@@ -1,5 +1,5 @@
 // Tempel tautan Google Form di antara tanda kutip, contoh: "https://forms.gle/xxxx"
-var GFORM_URL = "";
+var GFORM_URL = "https://forms.gle/tryWNwP8D8Tw3kQ99";
 
 // Lama minimal layar loading awal, dalam milidetik (1800 = 1,8 detik)
 var LOADING_MS = 1800;
